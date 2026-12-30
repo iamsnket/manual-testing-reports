@@ -3,7 +3,7 @@ Manual QA Report - Field Force Connect (Auth Module)
 Tested Sign Up, Login, OTP Login, and Forgot Password flows on test.fieldforceconnect.com.
 
 Results
-- 43 test cases executed: 41 passed (95.3%), 2 failed (4.7%)
+- 43 test cases executed: 41 passed, 2 failed 
 - 14 field validation rules checked
 - 4 bugs logged (1 Medium, 3 Low)
 
